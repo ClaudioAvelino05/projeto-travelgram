@@ -8,4 +8,15 @@ main img{
     width: 286px;
     height: 286px;
     object-fit: cover;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    transition: .3s ease;
+}
+main img:hover{
+    transform: translateY(-4px);
+    transition: .3s;
+    border-color: rgba(255, 255, 255, 0.2);
+    transform: translateY(-6px) scale(1.03);
+     filter: brightness(1.08);
 }

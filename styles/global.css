@@ -4,13 +4,13 @@
     box-sizing: border-box;
 }
 :root{
-    --brand-color: #EF5F4C;
-    --background-color: #FFFFFF;
-    --surface-color: #F5F5F5;
+    --brand-color: #2563EB;
+    --background-color: #1E293B;
+    --surface-color: #4A6FA5;
     --skeleton-color: #D9D9D9;
     --shape-transparency: #ffffff8f;
-    --text-color-primary: #313131;
-    --text-color-secondary: #6C6C6C;
+    --text-color-primary: #FFFFFF;
+    --text-color-secondary: #FFFFFF;
 
     --font-family: "Poppins", sans-serif;
     --text-lg: bold 32px/125% var(--font-family);
